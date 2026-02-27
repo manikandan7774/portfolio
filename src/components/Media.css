@@ -1,0 +1,128 @@
+/* Beyond Work – minimal, professional */
+.beyond-work-section {
+  padding: 4.5rem 0;
+}
+
+.beyond-work-card {
+  padding: 2.5rem 2.5rem 2.25rem;
+  max-width: 560px;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.beyond-work-card:hover {
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.beyond-work-label {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 0.75rem;
+}
+
+.beyond-work-title {
+  font-size: clamp(1.35rem, 3vw, 1.6rem);
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.3px;
+  margin-bottom: 1.25rem;
+}
+
+.beyond-work-description {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin: 0 auto 1.75rem;
+  max-width: 420px;
+}
+
+.beyond-work-youtube {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1.25rem;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  font-weight: 500;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.02);
+  transition: color 0.25s ease, border-color 0.25s ease, background 0.25s ease, transform 0.2s ease;
+}
+
+.beyond-work-youtube:hover {
+  color: var(--text-primary);
+  border-color: rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.04);
+  transform: translateY(-1px);
+}
+
+.beyond-work-youtube:focus {
+  outline: none;
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 0 2px rgba(124, 58, 237, 0.15);
+}
+
+.beyond-work-youtube-icon {
+  font-size: 1.25rem;
+  color: var(--text-muted);
+  transition: color 0.25s ease;
+}
+
+.beyond-work-youtube:hover .beyond-work-youtube-icon {
+  color: #f87171;
+}
+
+.beyond-work-youtube-text {
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 768px) {
+  .beyond-work-section {
+    padding: 3.5rem 0;
+  }
+
+  .beyond-work-card {
+    padding: 2rem 1.5rem 1.75rem;
+  }
+
+  .beyond-work-description {
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .beyond-work-youtube {
+    padding: 0.55rem 1.1rem;
+    font-size: 0.85rem;
+  }
+
+  .beyond-work-youtube-icon {
+    font-size: 1.15rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .beyond-work-section {
+    padding: 3rem 0;
+  }
+
+  .beyond-work-card {
+    padding: 1.75rem 1.25rem 1.5rem;
+  }
+
+  .beyond-work-title {
+    font-size: 1.25rem;
+  }
+
+  .beyond-work-description {
+    font-size: 0.875rem;
+    line-height: 1.65;
+  }
+}

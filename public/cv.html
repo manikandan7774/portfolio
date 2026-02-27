@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manikandan R - CV</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --text-main: #1f2937;
+            --text-light: #6b7280;
+            --border: #e5e7eb;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text-main);
+            line-height: 1.5;
+            background: #f3f4f6;
+            padding: 40px 20px;
+        }
+
+        .cv-container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: white;
+            padding: 50px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+            border-radius: 8px;
+        }
+
+        header {
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+
+        .header-left h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--text-main);
+            margin-bottom: 5px;
+        }
+
+        .header-left h2 {
+            font-size: 1.25rem;
+            font-weight: 500;
+            color: var(--primary);
+        }
+
+        .header-right {
+            text-align: right;
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        .header-right p {
+            margin-bottom: 3px;
+        }
+
+        .header-right a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        h3 {
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--primary);
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .exp-item,
+        .edu-item {
+            margin-bottom: 20px;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .item-sub {
+            display: flex;
+            justify-content: space-between;
+            color: var(--text-light);
+            font-size: 0.95rem;
+            margin-bottom: 8px;
+        }
+
+        ul {
+            list-style-type: none;
+        }
+
+        .bullet-list li {
+            position: relative;
+            padding-left: 15px;
+            margin-bottom: 5px;
+            font-size: 0.95rem;
+        }
+
+        .bullet-list li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .skill-cat strong {
+            display: block;
+            margin-bottom: 5px;
+            font-size: 0.95rem;
+        }
+
+        .skill-tags {
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        .project-item {
+            margin-bottom: 15px;
+        }
+
+        .project-title {
+            font-weight: 600;
+            margin-bottom: 3px;
+        }
+
+        .project-desc {
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .cv-container {
+                box-shadow: none;
+                width: 100%;
+                padding: 0;
+            }
+
+            .no-print {
+                display: none;
+            }
+        }
+
+        .no-print-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            padding: 10px 20px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 600;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+
+<body>
+    <button class="no-print-btn no-print" onclick="window.print()">Print / Save as PDF</button>
+
+    <div class="cv-container">
+        <header>
+            <div class="header-left">
+                <h1>Manikandan R.</h1>
+                <h2>Software Developer</h2>
+            </div>
+            <div class="header-right">
+                <p>kanm7774@gmail.com</p>
+                <p><a href="https://github.com/manikandan7774">github.com/manikandan7774</a></p>
+                <p><a href="https://www.linkedin.com/in/manikandan-r-08534919b">linkedin.com/in/manikandan-r</a></p>
+            </div>
+        </header>
+
+        <section>
+            <h3>Professional Summary</h3>
+            <p>
+                Detail-oriented Software Developer with over 4 years of experience at Zoho Corporation.
+                Proven track record in building scalable full-stack applications using Java, React, and MySQL.
+                Unique background in Civil Engineering providing a strong foundation in structural design and
+                problem-solving.
+            </p>
+        </section>
+
+        <section>
+            <h3>Experience</h3>
+
+            <div class="exp-item">
+                <div class="item-header">
+                    <span>Member Technical Staff</span>
+                    <span>Aug 2022 – Present</span>
+                </div>
+                <div class="item-sub">
+                    <span>Zoho Corporation</span>
+                    <span>Chennai, India</span>
+                </div>
+                <ul class="bullet-list">
+                    <li>Developed and maintained the Annual Engagement Survey module, a core component for measuring
+                        employee pulse.</li>
+                    <li>Designed and implemented complex reporting systems and real-time analytics dashboards.</li>
+                    <li>Optimized client-side performance using React and modern JavaScript (ES6+).</li>
+                    <li>Applied robust backend design patterns (Onion, Strategy) to ensure code maintainability and
+                        scalability.</li>
+                </ul>
+            </div>
+
+            <div class="exp-item">
+                <div class="item-header">
+                    <span>ZS Trainee</span>
+                    <span>2021 – 2022</span>
+                </div>
+                <div class="item-sub">
+                    <span>Zoho Corporation</span>
+                    <span>Chennai, India</span>
+                </div>
+                <ul class="bullet-list">
+                    <li>Provided critical API support for mobile application integrations.</li>
+                    <li>Collaborated on client-side development using JSX and JavaScript.</li>
+                    <li>Contributed to the development of internal tools and feature enhancements.</li>
+                </ul>
+            </div>
+
+            <div class="exp-item">
+                <div class="item-header">
+                    <span>ZS Student</span>
+                    <span>2020 – 2021</span>
+                </div>
+                <div class="item-sub">
+                    <span>Zoho Schools of Learning</span>
+                    <span>Chennai, India</span>
+                </div>
+                <ul class="bullet-list">
+                    <li>Completed intensive training in problem-solving, Data Structures, and Algorithms.</li>
+                    <li>Mastered full-stack technologies including Java, Python, JS, CSS, and MySQL.</li>
+                    <li>Developed various mini-projects to apply core programming concepts.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h3>Education</h3>
+
+            <div class="edu-item">
+                <div class="item-header">
+                    <span>Bachelor of Computer Application (BCA)</span>
+                    <span>2023 – 2026 (Expected)</span>
+                </div>
+                <div class="item-sub">
+                    <span>SRM Institute of Science and Technology</span>
+                    <span>Distance/Online</span>
+                </div>
+            </div>
+
+            <div class="edu-item">
+                <div class="item-header">
+                    <span>Diploma in Civil Engineering</span>
+                    <span>2017 – 2020</span>
+                </div>
+                <div class="item-sub">
+                    <span>Sankar Polytechnic College</span>
+                    <span>Tamil Nadu, India</span>
+                </div>
+                <ul class="bullet-list">
+                    <li>Specialized in building design, structural analysis, and surveying.</li>
+                    <li>Proficient in AutoCAD, Revit, and 3D Max.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h3>Technical Skills</h3>
+            <div class="skills-grid">
+                <div class="skill-cat">
+                    <strong>Languages</strong>
+                    <span class="skill-tags">Java, JavaScript (ES6+), Python, SQL, HTML5, CSS3</span>
+                </div>
+                <div class="skill-cat">
+                    <strong>Frameworks & Libraries</strong>
+                    <span class="skill-tags">React, Struts, JSX, Redux, Spring Boot</span>
+                </div>
+                <div class="skill-cat">
+                    <strong>Tools & Concepts</strong>
+                    <span class="skill-tags">MySQL, Git, Tomcat, RESTful APIs, Design Patterns, OOPS</span>
+                </div>
+                <div class="skill-cat">
+                    <strong>Engineering & Design</strong>
+                    <span class="skill-tags">AutoCAD, Revit, 3D Max, Structural Analysis, Estimation</span>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h3>Key Projects</h3>
+
+            <div class="project-item">
+                <p class="project-title">Employee Engagement Survey (Zoho)</p>
+                <p class="project-desc">Full-stack module for calculating employee pulse with complex logic and
+                    real-time reporting.</p>
+            </div>
+
+            <div class="project-item">
+                <p class="project-title">Apartment Complex Design (Civil)</p>
+                <p class="project-desc">Complete structural design and blueprint creation for a multi-story building
+                    using AutoCAD and Revit.</p>
+            </div>
+
+            <div class="project-item">
+                <p class="project-title">Task Management System</p>
+                <p class="project-desc">Collaborative tool for tracking work, built to master full-stack development
+                    concepts.</p>
+            </div>
+        </section>
+    </div>
+</body>
+
+</html>
