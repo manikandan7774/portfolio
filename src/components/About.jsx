@@ -4,8 +4,8 @@ import './About.css';
 
 const About = () => {
   const keyStrengths = [
-    'Java', 'React & JSX', 'MySQL', 'Struts',
-    'JavaScript (ES6+)', 'Design Patterns'
+    'Java', 'React & JSX', 'Node.js', 'MySQL',
+    'JavaScript (ES6+)', 'AI / RAG', 'Design Patterns'
   ];
 
   return (
@@ -31,14 +31,19 @@ const About = () => {
           >
             <div className="about-card glass-card">
               <p>
-                I am a software developer and influencer, born in 2002. After completing my{' '}
-                <strong>Diploma in Civil Engineering</strong>, I joined{' '}
-                <span className="highlight">Zoho School of Learning</span> for one year,
+                I am a full stack developer and influencer, born in 2002. After completing my{' '}
+                <strong>Diploma in Civil Engineering</strong>, I joined Zoho School of Learning for one year,
                 followed by one year of training at Zoho.
               </p>
               <p>
-                In 2022, I became a <strong>Member Technical Staff</strong> at Zoho, working as a
-                software developer handling both server-side and client-side development.
+                In 2022, I became a <strong>Member Technical Staff</strong> at{' '}
+                <span className="highlight">Zoho</span>, working as a full stack developer
+                solving complex problems with programming and critical thinking.
+              </p>
+              <p>
+                Beyond work, I'm deeply passionate about <strong>AI and emerging tech</strong>. I actively
+                learn and build projects out of personal interest — like an AI-powered WhatsApp chatbot
+                using RAG, embeddings, and cloud APIs — constantly pushing myself to grow.
               </p>
             </div>
           </motion.div>

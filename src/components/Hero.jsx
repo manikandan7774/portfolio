@@ -38,8 +38,8 @@ const Hero = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4, duration: 0.6 }}
           >
-            Backend Developer <span className="subtitle-divider">|</span>{' '}
-            AI Enthusiast <span className="subtitle-divider">|</span>{' '}
+            Full Stack Developer <span className="subtitle-divider">|</span>{' '}
+            AI Developer <span className="subtitle-divider">|</span>{' '}
             Content Creator
           </motion.p>
 
@@ -49,8 +49,8 @@ const Hero = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.5, duration: 0.6 }}
           >
-            Software developer with strong backend expertise and frontend experience.
-            Building scalable systems while exploring AI and creativity.
+            Full stack developer with strong backend and frontend expertise.
+            Building scalable systems and AI-powered applications.
           </motion.p>
 
           <motion.div

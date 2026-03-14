@@ -1,33 +1,39 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { FaCode, FaLayerGroup, FaDraftingCompass, FaTools } from 'react-icons/fa';
+import { FaCode, FaLayerGroup, FaDraftingCompass, FaTools, FaRobot } from 'react-icons/fa';
 import './Skills.css';
 
 const Skills = () => {
   const skillCategories = [
     {
+      title: 'AI & Cloud',
+      icon: <FaRobot />,
+      color: '#f59e0b',
+      skills: ['RAG', 'Embeddings', 'Groq API', 'OpenAI API', 'HuggingFace', 'Vector Database', 'Supabase', 'Render']
+    },
+    {
       title: 'Languages',
       icon: <FaCode />,
       color: '#7c3aed',
-      skills: ['Java', 'JavaScript', 'Python', 'SQL', 'HTML5', 'CSS3']
+      skills: ['Java', 'JavaScript', 'Python', 'Node.js', 'SQL', 'HTML5', 'CSS3']
     },
     {
       title: 'Frameworks & Libraries',
       icon: <FaLayerGroup />,
       color: '#06b6d4',
-      skills: ['React', 'Struts', 'JSX', 'Redux']
+      skills: ['React', 'Struts', 'JSX', 'Redux', 'Express.js']
     },
     {
       title: 'Engineering & Design',
       icon: <FaDraftingCompass />,
       color: '#ec4899',
-      skills: ['AutoCAD', 'Revit', '3D Max', 'System Design', 'Design Patterns']
+      skills: ['AutoCAD', 'Revit', '3D Max', 'System Design', 'Java Design Patterns', 'Java Architecture']
     },
     {
       title: 'Tools & Concepts',
       icon: <FaTools />,
       color: '#22c55e',
-      skills: ['MySQL', 'Git', 'Tomcat', 'RESTful APIs', 'Data Structures', 'OOPS']
+      skills: ['MySQL', 'Git', 'Tomcat', 'RESTful APIs', 'Data Structures', 'OOPS', 'Problem Solving', 'Critical Thinking', 'Debugging', 'Agile']
     }
   ];
 

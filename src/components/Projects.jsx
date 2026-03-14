@@ -9,6 +9,13 @@ const Projects = () => {
 
   const projects = [
     {
+      title: 'WhatsApp AI Chatbot',
+      description: 'An AI-powered WhatsApp chatbot built with Node.js and WhatsApp Cloud API. Uses RAG with embeddings to answer questions intelligently, powered by Groq, OpenAI, and HuggingFace APIs with Supabase as the vector database.',
+      tech: ['Node.js', 'WhatsApp Cloud API', 'RAG', 'Groq API', 'OpenAI', 'HuggingFace', 'Supabase', 'Render'],
+      gradient: 'linear-gradient(135deg, #f59e0b, #f97316)',
+      links: { github: 'https://github.com/manikandan7774/whatsapp-bot' }
+    },
+    {
       title: 'Employee Engagement Survey',
       description: 'A comprehensive module built at Zoho to calculate employee pulse. Features include complex survey logic, real-time reporting, and actionable analytics.',
       tech: ['Java', 'Struts', 'MySQL', 'React', 'Design Patterns'],
@@ -27,13 +34,6 @@ const Projects = () => {
         { url: '/apartment-firstfloor-plan.jpg', title: 'First Floor Plan' },
         { url: '/apartment-section.jpg', title: 'Section View' }
       ]
-    },
-    {
-      title: 'Task Management System',
-      description: 'A collaborative tool for organizing and tracking work, built during training to master full-stack development concepts.',
-      tech: ['Java', 'JavaScript', 'HTML/CSS', 'MySQL'],
-      gradient: 'linear-gradient(135deg, #ec4899, #f472b6)',
-      links: {}
     }
   ];
 

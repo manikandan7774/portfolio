@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zenith - Premium Task Manager</title>
+    <meta name="description"
+        content="A stunning, modern todo list application with glassmorphism design and smooth animations to boost your productivity.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-animation">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <main class="app-container">
+        <header>
+            <div class="header-title-wrapper">
+                <div class="logo-icon">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                        <path d="M2 17l10 5 10-5"></path>
+                        <path d="M2 12l10 5 10-5"></path>
+                    </svg>
+                </div>
+                <h1 id="app-title">Zenith <span class="dot">.</span></h1>
+            </div>
+            <p id="app-subtitle">Elevate your productivity</p>
+
+            <div class="progress-container">
+                <div class="progress-info">
+                    <span id="progress-text">0% Done</span>
+                    <span id="progress-count">0/0</span>
+                </div>
+                <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" id="progress-fill"></div>
+                </div>
+            </div>
+        </header>
+
+        <form id="todo-form" autocomplete="off">
+            <div class="input-group">
+                <input type="text" id="todo-input" placeholder="What needs to be done?" aria-label="Add a new task"
+                    required>
+                <button type="submit" id="add-btn" aria-label="Add task">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="12" y1="5" x2="12" y2="19"></line>
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                    </svg>
+                </button>
+            </div>
+        </form>
+
+        <div class="filters" id="todo-filters">
+            <button class="filter-btn active" data-filter="all" id="filter-all">All</button>
+            <button class="filter-btn" data-filter="active" id="filter-active">Active</button>
+            <button class="filter-btn" data-filter="completed" id="filter-completed">Completed</button>
+        </div>
+
+        <div class="todo-list-container">
+            <ul id="todo-list" class="todo-list">
+                <!-- Tasks will be dynamically injected here -->
+            </ul>
+
+            <div id="empty-state" class="empty-state">
+                <div class="empty-icon">✨</div>
+                <p>All caught up!</p>
+                <span>Add a task above to get started.</span>
+            </div>
+        </div>
+
+        <footer>
+            <div class="stats">
+                <span id="tasks-left">0 tasks left</span>
+            </div>
+            <button id="clear-completed" class="clear-btn">Clear completed</button>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
