@@ -35,7 +35,7 @@ const Navbar = () => {
     >
       <div className="container navbar-container">
         <a href="#" className="logo">
-          <span className="logo-icon">M</span>
+          <img src="/logo.jpg" alt="Mani On The Go" className="logo-image" />
           <span className="logo-text">Mani<span className="logo-accent">OnTheGo</span></span>
         </a>
 
